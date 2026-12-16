@@ -1,0 +1,74 @@
+
+/* html {}
+[class*="col"] {
+    border: 1px solid #ff0000;
+}
+[class*="row"]{
+    border: 1px solid #00ff22;
+} */
+[class*="col"] {
+    border: 3px solid #ff0000;
+}
+[class*="row"]{
+    border: 3px solid #00ff22;
+}
+@import url('https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&display=swap');
+ @font-face {
+    font-family: computer;
+    src: url('../fonts/alarm\ clock.ttf') format('truetype');
+ }
+ 
+.love-ya-like-a-sister-regular {
+  font-family: "Love Ya Like A Sister", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+html {
+    background-color: #73A0BD;
+    color: #deefff;
+    background-image: url(../imgs/icepat.jpg) ;
+    background-size: cover;
+    height: 100%;
+    
+}
+body {
+    background-color: #1F3544;
+    margin: 0 auto;
+    width: 70%;
+    min-height: 100vh;
+    box-shadow: 0px 0px 250px #2b093a;
+}
+div#header {
+    background-image: url(../imgs/icebanner.jpg);
+    background-color: #796CBB;
+    padding: 20px;
+    font-family: "Sekuya", sans-serif;
+    height: 85px;
+}
+h1 {
+    color: #062e53;
+    font-size: 60px;
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+div#article {
+    background-color: #1F3544;
+    font-family: "Love Ya Like A Sister", cursive;
+    color: #deefff;
+    font-size: 30px;
+    text-align: center;
+}
+div#screencountdown {
+    background-image: url(../imgs/screen.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-color: #0f1920;
+   box-shadow: 0px 0px 30px #000000;
+   border-radius: 100px;
+   width: 45%;
+   height: 470px;
+}
+
+    
